@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-HN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Línea Justa, rediseño</title>
+<link rel="stylesheet" href="estilos.css">
+<script>
+  const parametros = new URLSearchParams(location.search);
+  if (parametros.get("tema")) document.documentElement.dataset.tema = parametros.get("tema");
+</script>
+</head>
+<body>
+<a class="salto" href="#pantalla">Ir al contenido</a>
+<div class="prueba" role="region" aria-label="Controles del prototipo"><span>Datos inventados</span><button type="button" data-accion="siguiente">Siguiente jugada</button><button type="button" data-accion="tema">Claro u oscuro</button></div>
+<header class="techo">
+  <a class="marca" href="#/hoy" translate="no">Línea<i></i> Justa</a>
+  <nav class="menu" aria-label="Secciones" id="menu"></nav>
+  <a class="buscar" href="#/explorar">Buscar</a>
+</header>
+<main id="pantalla" tabindex="-1"></main>
+<footer class="pie"><p>Solo para mayores de 18 años. Son probabilidades: hasta una buena jugada falla seguido. Juega solo lo que puedas perder.</p></footer>
+<aside class="armando" id="armando" aria-label="Boleta que estás armando" hidden></aside>
+<p class="solo-lector" role="status" id="avisos"></p>
+<script src="datos.js"></script>
+<script src="calculo.js"></script>
+<script src="movimiento.js"></script>
+<script src="piezas.js"></script>
+<script src="pantallas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

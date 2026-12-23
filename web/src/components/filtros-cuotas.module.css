@@ -1,0 +1,7 @@
+.filtros { display: grid; gap: 1rem; min-width: 0; transition: opacity 150ms ease 120ms; }
+.filtros[data-cargando] { opacity: 0.6; }
+.listas { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.listas > * { min-width: 0; }
+.mostrar { justify-self: start; }
+@media (max-width: 47.99rem) { .listas:not([data-abiertos]) { display: none; } }
+@media (min-width: 48rem) { .mostrar { display: none; } .listas { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

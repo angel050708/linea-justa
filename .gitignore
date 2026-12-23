@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.parquet
+datos/
+!motor/motor/datos/
+modelos-guardados/
+.pytest_cache/
+.ruff_cache/
+capturas/

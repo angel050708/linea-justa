@@ -1,0 +1,12 @@
+.calibracion { display: grid; gap: 1.5rem clamp(2rem, 6vw, 5rem); align-items: start; }
+.calibracion > * { min-width: 0; }
+.calibracion > div { display: grid; gap: 0.75rem; }
+.calibracion figure { max-width: 30rem; }
+.plano { position: relative; aspect-ratio: 1; margin: 0.75rem 0.75rem 1.75rem 2rem; border: solid var(--tinta); border-width: 0 0 3px 3px; }
+.plano path { stroke: var(--tinta-2); stroke-width: 2; stroke-dasharray: 5 5; vector-effect: non-scaling-stroke; }
+.plano i { position: absolute; aspect-ratio: 1; translate: -50% 50%; border-radius: 50%; background: var(--balon); box-shadow: 0 0 0 2px var(--suelo); }
+.plano small { position: absolute; color: var(--tinta-2); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+.vertical { inset-inline-end: calc(100% + 0.625rem); translate: 0 50%; }
+.horizontal { top: calc(100% + 0.375rem); translate: -50% 0; }
+.calibracion figcaption { color: var(--tinta-2); font-size: 0.875rem; }
+@media (min-width: 48rem) { .calibracion { grid-template-columns: 1fr 1fr; } }

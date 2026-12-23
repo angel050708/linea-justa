@@ -1,0 +1,7 @@
+.planes :is(th, td) { padding: 0.75rem 0; border-top: 1px solid var(--raya); text-align: start; vertical-align: top; }
+.planes thead th { border: 0; font: 900 1.875rem/1 var(--cartel), sans-serif; }
+.planes :is(td, thead th:not(:first-child)) { width: 27%; padding-inline-start: 0.75rem; }
+.planes tbody th { font-weight: 500; }
+.planes td:last-child { font-weight: 750; }
+.usos li { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.625rem; }
+.usos li + li { border-top: 1px solid var(--raya); }

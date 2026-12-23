@@ -1,0 +1,11 @@
+.formulario { display: grid; gap: 0.75rem; max-width: 46rem; }
+.texto { min-height: 11rem; padding: 1rem; border: 0; border-bottom: 4px solid var(--tinta); border-radius: 0; font-size: 1.0625rem; line-height: 1.6; resize: vertical; }
+.acciones { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.salida { display: grid; gap: clamp(2.25rem, 1.75rem + 2vw, 3.5rem); }
+.salida:empty { display: none; }
+.dudas li { display: grid; gap: 0.125rem 1.5rem; padding-block: 0.625rem; border-bottom: 1px dashed var(--raya); }
+.dudas q { overflow-wrap: anywhere; font-weight: 600; }
+.dudas span { color: var(--tinta-2); }
+@media (min-width: 60rem) {
+  .dudas li { grid-template-columns: 1fr 1fr; }
+}

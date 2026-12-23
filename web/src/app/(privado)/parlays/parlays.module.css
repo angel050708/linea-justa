@@ -1,0 +1,8 @@
+/* Tu parlay va primero en el teléfono, y fijo a la derecha en la computadora. */
+.cabeza { display: grid; gap: 0.5rem; padding: 1.25rem var(--margen) 0; }
+.titulo { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.5rem; }
+.propuestos { padding-top: 3.5rem; }
+@media (min-width: 62rem) {
+  .parlays > :first-child { order: 1; }
+  .cabeza { padding-top: 1.5rem; }
+}

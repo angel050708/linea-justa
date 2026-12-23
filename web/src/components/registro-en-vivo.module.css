@@ -1,0 +1,3 @@
+.resumen { font-size: 1.125rem; }
+.titulo { text-align: start; font-weight: 680; padding-bottom: 0.25rem; }
+@media (max-width: 47.99rem) { .mercados :is(th, td) { padding-inline: 0.25rem; } .mercados :is(th, td):nth-child(2) { display: none; } }

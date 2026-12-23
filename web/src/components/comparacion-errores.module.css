@@ -1,0 +1,20 @@
+.errores { display: grid; gap: 1rem; min-width: 0; }
+.leyenda { display: flex; flex-wrap: wrap; gap: 0.375rem 1.25rem; font-size: 0.9375rem; }
+.leyenda li { display: inline-flex; align-items: center; gap: 0.5rem; }
+.errores i { display: inline-block; flex: none; width: 0.75rem; height: 0.75rem; }
+.errores i[data-marca="modelo"] { border-radius: 50%; background: var(--balon); }
+.errores i[data-marca="multiplicativo"] { rotate: 45deg; scale: 0.85; background: var(--suelo); border: 2.5px solid var(--tinta); }
+.errores i[data-marca="temporada"] { width: 4px; background: var(--tinta); }
+.errores i[data-marca="diez"] { border-radius: 50%; background: var(--suelo); border: 2.5px solid var(--tinta-2); }
+.tabla .carril { width: 38%; }
+.pista { position: relative; display: block; height: 1.25rem; background: linear-gradient(var(--raya) 0 0) center / 100% 2px no-repeat; }
+.pista i { position: absolute; top: 50%; translate: -50% -50%; }
+.pista i[data-marca="temporada"] { height: 1.125rem; }
+@media (max-width: 47.99rem) {
+  .tabla .ancha { display: none; }
+  .tabla tr { display: grid; grid-template-columns: 1fr 4rem 5.5rem 5rem; align-items: center; }
+  .tabla :is(th, td) { border: 0; padding: 0.375rem 0; }
+  .tabla tbody tr { border-bottom: 1px solid var(--raya); padding-block: 0.375rem; }
+  .tabla .carril { grid-column: 1 / -1; grid-row: 2; width: auto; }
+  .tabla thead .carril { display: none; }
+}

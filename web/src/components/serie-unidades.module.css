@@ -1,0 +1,9 @@
+.serie { display: grid; gap: 0.75rem; padding-block: 0.75rem; }
+.serie figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1.5rem; }
+.plano { position: relative; height: 11rem; margin-inline: 1.25rem 0.5rem; touch-action: pan-y; cursor: crosshair; }
+.plano svg { width: 100%; height: 100%; overflow: visible; }
+.plano polyline { fill: none; stroke: var(--balon); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.cero { position: absolute; inset-inline: 0; border-top: 2px solid var(--tinta-2); }
+.cero small { position: absolute; inset-inline-end: calc(100% + 0.5rem); translate: 0 -50%; color: var(--tinta-2); font-size: 0.8125rem; }
+.punto { position: absolute; width: 0.875rem; height: 0.875rem; translate: -50% -50%; border-radius: 50%; background: var(--balon); box-shadow: 0 0 0 2px var(--suelo); }
+.fechas { display: flex; justify-content: space-between; color: var(--tinta-2); font-size: 0.8125rem; }

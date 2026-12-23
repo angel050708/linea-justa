@@ -1,0 +1,15 @@
+.entrada { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; }
+/* La marca en grande: dos colores, y la línea donde toca. */
+.piso {
+  display: grid; align-content: space-between; gap: 2.5rem; padding: 1.5rem var(--margen) 7rem; color: #fff;
+  background:
+    linear-gradient(90deg, #1d428a 66%, #fff 66% calc(66% + 5px), #98002e calc(66% + 5px)) 0 100% / 100% 4.5rem no-repeat,
+    linear-gradient(90deg, #1d428a 50%, #98002e 50%);
+}
+.piso p { font: 900 clamp(3rem, 1.6rem + 5.6vw, 7rem)/0.86 var(--cartel), sans-serif; word-spacing: 0.06em; text-wrap: balance; max-width: 11ch; }
+.formulario { display: grid; align-content: center; gap: 1rem; width: min(100%, 26rem); margin-inline: auto; padding: 2rem var(--margen); }
+.aviso { padding-inline-start: 0.875rem; border-inline-start: 4px solid var(--balon); font-weight: 600; }
+@media (max-width: 59.99rem) { .formulario { align-content: start; } }
+@media (min-width: 60rem) { .entrada { grid-template: 1fr / 1.6fr 1fr; } .piso { padding: 2.5rem 2.5rem 14rem; background-size: 100% 11rem, auto; } }
+.casilla { display: flex; align-items: center; gap: 0.75rem; min-height: 44px; font-weight: 650; }
+.casilla input { width: 1.375rem; height: 1.375rem; accent-color: var(--tinta); }

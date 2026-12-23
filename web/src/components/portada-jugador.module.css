@@ -1,0 +1,18 @@
+.portada { position: relative; isolation: isolate; container-type: inline-size; overflow: hidden; overflow: clip; display: grid; gap: 1.75rem; padding: 1rem var(--margen) 1.5rem; background: var(--tono); color: #fff; }
+.portada :focus-visible { outline-color: #fff; }
+.portada h1 { font-size: min(11rem, 19cqi); line-height: 0.8; overflow-wrap: anywhere; }
+.portada h1 span { display: block; }
+.estado { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-bottom: 1rem; font-weight: 700; }
+.gigante { position: absolute; z-index: -1; right: -0.03em; bottom: -0.14em; font: 900 62cqi/0.8 var(--cartel), sans-serif; color: rgb(0 0 0 / 0.16); }
+.datos { display: grid; gap: 0.5rem; align-content: end; }
+.datos dl { display: flex; gap: 1.5rem; }
+.datos dl > div { display: flex; flex-direction: column-reverse; }
+.datos dt { font-weight: 650; }
+.datos dd { margin: 0; font-size: min(9rem, 15cqi); line-height: 0.85; }
+@media (min-width: 62rem) {
+  .portada { grid-template-columns: minmax(0, 1fr) auto; align-items: end; min-height: 26rem; padding: 2rem; }
+  .portada h1 { font-size: min(11rem, 10.5cqi); }
+  .gigante { right: 24%; font-size: min(44rem, 40cqi); }
+  .datos dl { gap: 2.25rem; }
+  .datos dd { font-size: min(9rem, 9cqi); }
+}

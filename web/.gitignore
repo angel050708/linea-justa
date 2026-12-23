@@ -1,0 +1,6 @@
+next-env.d.ts
+*.tsbuildinfo
+.pnpm-store/
+capturas/
+playwright-report/
+test-results/

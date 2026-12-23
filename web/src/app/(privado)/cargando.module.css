@@ -1,0 +1,4 @@
+.cargando { display: grid; gap: 1rem; max-width: 26rem; padding: 3rem var(--margen); color: var(--tinta-2); animation: aparece 300ms ease 200ms backwards; }
+.cargando > :first-child { animation: respira 1.4s ease-in-out infinite alternate; }
+@keyframes aparece { from { opacity: 0; } }
+@keyframes respira { from { opacity: 0.9; } to { opacity: 0.35; } }

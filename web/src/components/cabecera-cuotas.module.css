@@ -1,0 +1,9 @@
+.frescura { color: var(--tinta-2); font-size: 0.9375rem; }
+.frescura summary { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.5rem; min-height: 44px; list-style: none; }
+.frescura summary::-webkit-details-marker { display: none; }
+.frescura summary > span { display: inline-flex; align-items: center; gap: 0.5rem; }
+.frescura summary::after { content: "Ver casas"; color: var(--acento); font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
+.frescura[open] summary::after { content: "Ocultar"; }
+.frescura ul { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; padding-block: 0.5rem 0.75rem; }
+.frescura li b { display: block; color: var(--tinta); }
+.frescura p { max-width: 68ch; padding-bottom: 0.625rem; }

@@ -1,0 +1,23 @@
+.lista { border-top: 1px solid var(--raya); }
+.fila { border-bottom: 1px solid var(--raya); }
+.resumen { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem 1rem; align-items: center; width: 100%; padding: 0.75rem 0; border: 0; background: none; text-align: start; }
+.quien { display: flex; align-items: center; gap: 0.75rem; min-width: 0; }
+.quien > span { display: grid; min-width: 0; line-height: 1.3; }
+.quien small { display: flex; align-items: center; gap: 0.25rem; color: var(--tinta-2); font-size: 0.875rem; }
+.media { text-align: end; }
+.media b { font: 900 2.25rem/0.9 var(--cartel), sans-serif; }
+.linea { grid-column: 1 / -1; font-size: 0.9375rem; text-align: end; white-space: nowrap; }
+.linea b { font-size: 1.0625rem; }
+.tipico { grid-column: 1 / -1; display: grid; }
+.tipico small { color: var(--tinta-2); font-size: 0.9375rem; }
+.panel { display: grid; gap: 1.25rem; padding-block: 0.25rem 1.5rem; }
+.panel[hidden] { display: none; }
+.panel > * { transition: opacity 180ms var(--sale), transform 180ms var(--sale); @starting-style { opacity: 0; transform: translateY(-6px); } }
+.contexto { display: grid; gap: 0.75rem 2.5rem; }
+.contexto ul { display: grid; gap: 0.25rem; }
+@media (min-width: 48rem) {
+  .resumen { grid-template-columns: 13rem 4.5rem minmax(0, 1fr) 9.5rem; gap: 1.25rem; }
+  .linea, .tipico { grid-column: auto; }
+  .contexto { grid-template-columns: 1fr 1.4fr; }
+}
+@media (hover: hover) and (pointer: fine) { .resumen:hover .quien b { text-decoration: underline; text-underline-offset: 0.2em; } }

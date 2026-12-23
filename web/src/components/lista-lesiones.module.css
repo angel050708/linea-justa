@@ -1,0 +1,8 @@
+.equipos { display: grid; gap: 1.5rem clamp(2rem, 6vw, 5rem); }
+.equipos ul { margin-top: 0.5rem; }
+.equipos li { display: grid; grid-template-columns: 7.25rem 1fr; gap: 0.75rem; padding-block: 0.625rem; border-bottom: 1px solid var(--raya); }
+.equipos a { font-weight: 640; text-underline-offset: 0.2em; }
+.equipos small { display: block; color: var(--tinta-2); font-size: 0.875rem; }
+.estado { display: inline-flex; align-items: center; gap: 0.5rem; align-self: start; font-size: 0.9375rem; font-weight: 600; }
+.equipos ul:empty::after { content: "Sin bajas ni dudas"; color: var(--tinta-2); }
+@media (min-width: 48rem) { .equipos { grid-template-columns: 1fr 1fr; } }

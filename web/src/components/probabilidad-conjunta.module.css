@@ -1,0 +1,4 @@
+.conjunta { display: grid; gap: 0.75rem; align-content: start; }
+.titular { font-weight: 650; }
+.titular b { display: block; margin-bottom: 0.5rem; font: 900 clamp(3.5rem, 2.8rem + 2.4vw, 4.5rem)/0.85 var(--cartel), sans-serif; word-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+.lectura { font-size: 0.9375rem; }

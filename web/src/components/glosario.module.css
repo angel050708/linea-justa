@@ -1,0 +1,3 @@
+.glosario { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 0.875rem 2rem; font-size: 0.875rem; }
+.glosario dt { font-weight: 680; }
+.glosario dd { margin: 0; color: var(--tinta-2); max-width: 46ch; }

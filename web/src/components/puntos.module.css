@@ -1,0 +1,5 @@
+.lleno { fill: var(--puntos-llenos, var(--balon)); }
+.hueco { fill: none; stroke: var(--puntos-huecos, var(--tinta-2)); stroke-width: 1; }
+.balon { flex: none; width: 1rem; height: 1rem; }
+.balon .hueco { stroke-width: 1.6; }
+.balon .lleno { transform-box: fill-box; }

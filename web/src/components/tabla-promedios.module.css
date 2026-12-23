@@ -1,0 +1,3 @@
+.envoltura th[scope="row"] { position: sticky; inset-inline-start: 0; background: var(--suelo); padding-inline-end: 1rem; white-space: nowrap; }
+.envoltura small { display: block; color: var(--tinta-2); font-size: 0.8125rem; font-weight: 400; }
+.envoltura abbr { text-decoration: none; }

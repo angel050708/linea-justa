@@ -1,0 +1,7 @@
+.cifra { display: inline-flex; }
+.digito { display: inline-grid; overflow: hidden; overflow: clip; overflow-clip-margin: 0.05em; }
+.digito > * { grid-area: 1 / 1; }
+.entra { animation: entra 420ms var(--sale); }
+.sale { animation: sale 260ms var(--sale) forwards; }
+@keyframes entra { from { opacity: 0; transform: translateY(70%); } }
+@keyframes sale { to { opacity: 0; transform: translateY(-70%); } }

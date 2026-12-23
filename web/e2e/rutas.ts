@@ -1,0 +1,16 @@
+export const RUTAS: { nombre: string; ruta: string; abrir?: boolean }[] = [
+  { nombre: "hoy", ruta: "/" },
+  { nombre: "cuotas", ruta: "/cuotas", abrir: true },
+  { nombre: "tu-casa", ruta: "/cuotas/tu-casa" },
+  { nombre: "partido", ruta: "/partidos/9001" },
+  { nombre: "vivo", ruta: "/partidos/9003" },
+  { nombre: "picks", ruta: "/picks", abrir: true },
+  { nombre: "parlays", ruta: "/parlays" },
+  { nombre: "jugadores", ruta: "/jugadores" },
+  { nombre: "jugador", ruta: "/jugadores/1216" },
+  { nombre: "defensas", ruta: "/defensas" },
+  { nombre: "rendimiento", ruta: "/rendimiento" },
+  { nombre: "mias", ruta: "/mias" },
+  { nombre: "cuenta", ruta: "/cuenta" },
+  { nombre: "administracion", ruta: "/administracion" },
+];

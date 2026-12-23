@@ -1,0 +1,12 @@
+.titulo { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.mia { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; align-items: end; padding-block: 0.875rem; }
+.mia + .mia { border-top: 1px solid var(--raya); }
+.mia > :nth-child(n + 3) { grid-column: 1 / -1; }
+.actual { font-size: 3.25rem; line-height: 0.8; }
+.medida { margin-top: 0.625rem; }
+.estado { display: flex; justify-content: space-between; gap: 1rem; margin-top: 0.125rem; }
+.estado b { font-weight: 750; }
+@media (min-width: 62rem) {
+  .ancha .lista { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; }
+  .ancha .mia:nth-child(2) { border-top: 0; }
+}

@@ -1,0 +1,16 @@
+.salto { position: absolute; inset-inline-start: 1rem; top: -4rem; z-index: 30; padding: 0.75rem 1rem; background: var(--tinta); color: var(--suelo); border-radius: var(--radio); }
+.salto:focus { top: 0.5rem; }
+
+.demo { padding: 0.375rem var(--margen); background: var(--superficie); font-size: 0.875rem; text-align: center; }
+
+.cabecera { position: sticky; top: 0; z-index: 20; background: var(--suelo); border-bottom: 1px solid var(--raya); }
+.interior { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem); min-height: 3.25rem; padding-inline: var(--margen); }
+.inicio { color: var(--tinta); text-decoration: none; }
+.acciones { display: flex; align-items: center; margin-inline: auto -0.625rem; }
+.accion { min-height: 44px; min-width: 44px; padding: 0 0.625rem; border: 0; background: none; font-size: 1rem; font-weight: 700; }
+
+.contenido { min-height: 70dvh; outline: none; }
+.pie { padding: 3.5rem var(--margen) calc(1.5rem + var(--barra-inferior)); color: var(--tinta-2); font-size: 0.9375rem; }
+.pie p { max-width: 62ch; }
+
+.contenido > section { margin: 1.25rem var(--margen) 0; }

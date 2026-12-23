@@ -1,0 +1,15 @@
+/* A la izquierda lo que pasa, de orilla a orilla; a la derecha lo tuyo. */
+.marco { display: grid; grid-template-columns: minmax(0, 1fr); }
+.marco > * { min-width: 0; }
+.bloque { display: grid; align-content: start; gap: 0.875rem; padding: 1.75rem var(--margen) 0; }
+.bloque > * { min-width: 0; }
+.bloque:empty { display: none; }
+.dias { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.5rem; padding: 0.875rem var(--margen); }
+.junta { margin-top: 3px; }
+.tras { padding-block: 0 1.75rem; }
+@media (min-width: 62rem) {
+  .marco { grid-template-columns: minmax(0, 1fr) 25rem; min-height: calc(100dvh - 4rem); }
+  .lado { border-inline-start: 1px solid var(--raya); }
+  .lado .bloque { padding-inline: 1.5rem; }
+  .dias { padding-block: 1.25rem; }
+}

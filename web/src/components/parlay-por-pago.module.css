@@ -1,0 +1,19 @@
+.formulario { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; align-items: end; }
+.formulario > * { min-width: 0; }
+.pagos { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
+.pagos button { min-height: 5rem; border: 0; background: var(--superficie); font: 900 3rem/1 var(--cartel), sans-serif; font-variant-numeric: tabular-nums; transition: transform 140ms var(--sale); }
+.pagos button:active { transform: scale(0.97); }
+.pagos button[aria-pressed="true"] { background: var(--tinta); color: var(--suelo); }
+.formulario .campo { font-weight: 650; }
+.formulario > :is(:global(.boton), :global(.nota)) { grid-column: 1 / -1; }
+.formulario > :global(.boton) { min-height: 3.25rem; font-size: 1.125rem; }
+.salida { display: grid; gap: 1.5rem; padding-top: 0.75rem; }
+.salida:empty { display: none; }
+.otras { justify-self: start; }
+.mensaje { font-weight: 700; max-width: 62ch; }
+@media (min-width: 62rem) {
+  .formulario { grid-template-columns: repeat(3, minmax(0, 1fr)) auto; }
+  .formulario > :global(.boton) { grid-column: auto; min-height: 44px; }
+  .pagos button { min-height: 6.5rem; font-size: 4rem; }
+  .salida { max-width: 40rem; }
+}

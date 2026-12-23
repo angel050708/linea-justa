@@ -1,0 +1,11 @@
+.carrera li + li { margin-top: 3px; }
+.carrera a { display: grid; grid-template-columns: minmax(0, 1fr) 6.5rem; gap: 0.875rem; align-items: center; text-decoration: none; }
+.pista { position: relative; display: block; height: 3.5rem; overflow: hidden; overflow: clip; }
+.nombre { position: absolute; inset-block: 0; left: 0.875rem; display: flex; align-items: center; gap: 0.625rem; font: 850 1.625rem/1 var(--cartel), sans-serif; word-spacing: 0.06em; white-space: nowrap; }
+.nombre small { font: 650 0.875rem/1 var(--letra), sans-serif; }
+.barra { position: absolute; inset: 0 auto 0 0; width: calc(var(--largo) * 1%); overflow: hidden; background: light-dark(var(--tono), oklch(from var(--tono) max(l, 0.38) c h)); color: #fff; }
+.valor { text-align: end; }
+.valor b { font: 900 2.125rem/1 var(--cartel), sans-serif; font-variant-numeric: tabular-nums; }
+.valor small { display: block; color: var(--tinta-2); font-size: 0.8125rem; line-height: 1.2; }
+@media (min-width: 62rem) { .carrera a { grid-template-columns: minmax(0, 1fr) 11rem; } .valor small { font-size: 0.9375rem; } }
+@media (hover: hover) and (pointer: fine) { .carrera a:hover .nombre b { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.15em; } }

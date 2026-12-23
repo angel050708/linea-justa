@@ -1,0 +1,9 @@
+/* El color avanza y la línea dice hasta dónde tiene que llegar. */
+.medida { --viva: light-dark(var(--tono, var(--tinta)), oklch(from var(--tono, var(--tinta)) max(l, 0.58) c h)); position: relative; display: block; height: 1.5rem; }
+.riel { position: absolute; inset: 0.25rem 0; overflow: hidden; overflow: clip; background: var(--vacio); }
+.riel i { position: absolute; inset: 0; background: var(--viva); transform: translateX(calc(var(--lleno) * 1% - 100%)); transition: transform 700ms var(--mueve); }
+.linea { position: absolute; inset: 0 auto 0 calc(var(--linea) * 1% - 1.5px); width: 3px; background: var(--tinta); box-shadow: 0 0 0 1px var(--suelo); }
+.medida[data-espera] .linea { background: repeating-linear-gradient(var(--tinta) 0 4px, transparent 4px 7px); }
+.medida[data-alta] { height: 2.75rem; }
+/* En "Menos de" la línea es el límite: después de ella se pierde. */
+.medida[data-menos] .riel::after { content: ""; position: absolute; inset: 0 0 0 calc(var(--linea) * 1%); background: repeating-linear-gradient(115deg, var(--mal) 0 4px, transparent 4px 9px); }

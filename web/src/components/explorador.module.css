@@ -1,0 +1,47 @@
+/* Un panel a todo color con el tono del equipo. */
+.explorador {
+  --fondo-panel: var(--tono, var(--cancha));
+  display: grid; gap: 1.25rem; padding: 1.25rem var(--margen) 1.5rem; background: var(--fondo-panel); color: #fff; container-type: inline-size;
+}
+.explorador :focus-visible { outline-color: #fff; }
+.explorador > * { min-width: 0; }
+
+.sujeto { display: flex; flex-wrap: wrap; gap: 0 0.625rem; align-items: baseline; font-size: 1.125rem; }
+.sujeto strong { font-weight: 750; }
+.apuesta { font: 900 clamp(2.5rem, 13cqi, 3.5rem)/0.86 var(--cartel), sans-serif; word-spacing: 0.06em; margin-block: 0.5rem 0.75rem; text-wrap: balance; }
+.condicion { font-size: 1.25rem; }
+.condicion b { font-weight: 800; font-variant-numeric: tabular-nums; }
+.nota { margin-top: 0.375rem; max-width: 40ch; }
+
+.controles { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: end; }
+.lados, .pasos { display: flex; border-radius: var(--radio); background: var(--cancha-honda); overflow: clip; }
+.lados button, .pasos button { min-height: 3rem; min-width: 3.25rem; padding-inline: 0.875rem; border: 0; background: transparent; color: #fff; font-weight: 700; transition: background-color 120ms ease; }
+.lados button[aria-pressed="true"] { background: #fff; color: #000; }
+.pasos button:active { background: rgb(255 255 255 / 0.22); }
+.lados button:focus-visible, .pasos button:focus-visible { outline-offset: -4px; }
+.lados button[aria-pressed="true"]:focus-visible { outline-color: #000; }
+.precio { flex: 1 1 11rem; display: grid; gap: 0.25rem; font-size: 0.9375rem; font-weight: 650; }
+.precio input { min-height: 3rem; width: 100%; padding: 0.375rem 0.875rem; border: 0; border-radius: var(--radio); background: #fff; color: #000; font: 850 1.5rem/1 var(--cartel), sans-serif; font-variant-numeric: tabular-nums; }
+.precio input::placeholder { color: #5a5a60; font-weight: 600; opacity: 1; }
+
+.resultado { display: grid; gap: 1rem; align-content: start; }
+.numeros { display: flex; flex-wrap: wrap; align-items: end; gap: 0.5rem 1.75rem; }
+.numeros dt { font-size: 0.9375rem; }
+.numeros dd { margin: 0; }
+.numeros b { font: 900 2rem/0.95 var(--cartel), sans-serif; font-variant-numeric: tabular-nums; }
+.numeros [data-mayor] b { font-size: 4rem; line-height: 0.8; }
+.veredicto { display: block; padding: 0.75rem 1rem; border-radius: var(--radio); background: var(--cancha-honda); min-height: 4.75rem; }
+.veredicto strong { font-weight: 800; }
+.veredicto[data-tono="si"] { background: #fff; color: #04753a; }
+
+.pie { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+.pie p { flex: 1 1 16rem; font-size: 0.9375rem; }
+.pie :global(.boton) { background: var(--cancha-honda); border-color: transparent; color: #fff; }
+.pie :global(.boton):hover { background: rgb(0 0 0 / 0.42); }
+
+@media (min-width: 60rem) {
+  .explorador { grid-template-columns: minmax(17rem, 5fr) 7fr; grid-template-rows: auto auto 1fr auto; column-gap: 2.5rem; padding: 2rem; }
+  .piso { grid-column: 2; grid-row: 1 / span 3; align-self: end; }
+  .pie { grid-column: 1 / -1; }
+  .explorador[data-principal] .apuesta { font-size: clamp(3.5rem, 8.6cqi, 6rem); }
+}

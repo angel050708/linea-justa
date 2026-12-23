@@ -1,0 +1,26 @@
+/* Siempre oscuro, en los dos temas: la escalera y las barras necesitan aquí sus propios colores. */
+.armador { --tinta: #fff; --tinta-2: #b4b4bb; --suelo: var(--cancha); --vacio: rgb(255 255 255 / 0.22); --raya: rgb(255 255 255 / 0.22); display: grid; gap: 1rem; align-content: start; padding: 1.25rem var(--margen) 1.5rem; background: var(--cancha); color: #fff; }
+.armador > * { min-width: 0; }
+.armador [role="alert"] { --superficie: rgb(255 255 255 / 0.12); }
+.armador :focus-visible { outline-color: #fff; }
+.armador :global(.boton) { justify-self: start; border-color: transparent; background: rgb(255 255 255 / 0.16); color: #fff; }
+.titulo { display: flex; justify-content: space-between; align-items: center; }
+.enlace { min-height: 44px; border: 0; background: none; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+.quitar { display: grid; place-items: center; width: 44px; height: 44px; margin-inline-end: -0.75rem; border: 0; background: none; color: #fff; }
+.quitar svg { width: 1.125rem; fill: none; stroke: currentColor; stroke-width: 2.4; }
+.salida { min-height: 9.5rem; padding-top: 1rem; border-top: 4px solid #fff; }
+.pendiente { color: var(--tinta-2); }
+.pago { display: grid; grid-template-columns: 1fr 9rem; align-items: center; gap: 0.75rem; font-weight: 700; }
+.pago input { min-height: 3.25rem; width: 100%; padding: 0 0.875rem; border: 0; border-radius: var(--radio); background: #fff; color: #000; font: 900 1.75rem/1 var(--cartel), sans-serif; font-variant-numeric: tabular-nums; }
+.pago input::placeholder { color: #5a5a60; font-size: 1.25rem; font-weight: 650; opacity: 1; }
+.veredicto { padding: 0.75rem 1rem; border-radius: var(--radio); background: rgb(255 255 255 / 0.12); }
+.veredicto[data-vale] { background: #fff; color: #04753a; }
+.seguir { min-height: 3.25rem; border: 0; border-radius: var(--radio); background: #fff; color: #000; font-size: 1.125rem; font-weight: 800; transition: transform 120ms var(--sale); }
+.seguir:active { transform: scale(0.98); }
+.seguir:disabled { opacity: 0.7; }
+.enVivo { display: grid; gap: 1rem; padding: 1.75rem var(--margen) 0; }
+@media (min-width: 62rem) {
+  .armador { position: sticky; top: 4rem; max-height: calc(100dvh - 4rem); overflow-y: auto; scrollbar-width: thin; padding: 1.5rem; }
+  .enVivo { padding-inline: 1.5rem; }
+}
+@media (hover: hover) and (pointer: fine) { .quitar:hover, .armador :global(.boton):hover { background: rgb(255 255 255 / 0.26); } }

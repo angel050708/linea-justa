@@ -1,0 +1,9 @@
+node_modules
+.next
+.pnpm-store
+capturas
+playwright-report
+test-results
+.env*
+propuesta
+capturas

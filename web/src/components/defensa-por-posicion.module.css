@@ -1,0 +1,7 @@
+.lados { display: grid; gap: 2rem clamp(2rem, 4vw, 3rem); }
+.lados > * { min-width: 0; }
+.tabla caption { text-align: start; padding-bottom: 0.5rem; }
+.tabla :is(th, td) { padding: 0.375rem 0.4375rem; text-align: center; }
+.tabla th[scope="row"] { font-size: 0.875rem; line-height: 1.2; }
+.tabla td { border: 2px solid var(--suelo); }
+@media (min-width: 64rem) { .lados { grid-template-columns: 1fr 1fr; } }

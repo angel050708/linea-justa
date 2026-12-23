@@ -1,0 +1,4 @@
+.precios { display: grid; gap: 0.625rem; }
+.casa { display: inline-flex; align-items: center; gap: 0.5rem; line-height: 1.25; }
+.casa small { display: block; color: var(--tinta-2); font-weight: 400; font-size: 0.8125rem; }
+@media (max-width: 30rem) { .precios :is(th, td) { padding-inline: 0.25rem; } }

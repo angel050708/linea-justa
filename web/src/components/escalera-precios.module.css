@@ -1,0 +1,10 @@
+.escalera { display: grid; gap: 0.875rem; min-width: 0; }
+.escalera > * { min-width: 0; }
+.escalera > label { max-width: 22rem; }
+.tabla th[scope="row"] { position: sticky; inset-inline-start: 0; background: var(--suelo); white-space: nowrap; }
+.tabla td { color: var(--tinta-2); font-weight: 600; }
+.tabla td > span { display: inline-flex; align-items: center; gap: 0.3125rem; }
+.tabla td[data-mejor] { color: var(--tinta); font-weight: 780; }
+.tabla td[data-mejor] > span { border-bottom: 2px solid var(--tinta); }
+.tabla td:nth-child(2) { color: var(--tinta); }
+@media (max-width: 47.99rem) { .tabla :is(th, td) { padding-inline: 0.4375rem; font-size: 0.875rem; } }

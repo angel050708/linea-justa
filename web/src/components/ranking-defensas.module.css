@@ -1,0 +1,10 @@
+.ranking li { --viva: light-dark(var(--tono), oklch(from var(--tono) max(l, 0.58) c h)); display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) 6.5rem; gap: 0 0.875rem; align-items: center; min-height: 3.5rem; }
+.ranking small { display: block; color: var(--tinta-2); font-size: 0.875rem; line-height: 1.2; }
+.quien b { font-weight: 700; }
+.eje { position: relative; align-self: stretch; }
+.eje::before { content: ""; position: absolute; z-index: 1; inset-block: 0; left: calc(50% - 1.5px); width: 3px; background: var(--tinta); }
+.eje i { position: absolute; inset-block: 0.75rem; left: 50%; width: calc(var(--largo) * 1%); background: var(--viva); transition: width 420ms var(--sale); }
+.eje i[data-menos] { left: auto; right: 50%; }
+.cuanto { text-align: end; }
+.cuanto b { font: 900 1.75rem/1 var(--cartel), sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (min-width: 62rem) { .ranking li { grid-template-columns: 14rem minmax(0, 1fr) 9rem; gap: 0 1.5rem; } }

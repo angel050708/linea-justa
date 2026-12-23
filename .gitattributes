@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+# Interno: no va a la copia pública de GitHub.
+CLAUDE.md export-ignore
+deploy export-ignore
+tools export-ignore
+docs/estado.md export-ignore
+docs/plan.md export-ignore
+docs/producto.md export-ignore

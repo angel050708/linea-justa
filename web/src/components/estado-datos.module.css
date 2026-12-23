@@ -1,0 +1,9 @@
+.estado { color: var(--tinta-2); font-size: 0.9375rem; }
+.estado summary { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; align-items: center; min-height: 44px; list-style: none; }
+.estado summary::-webkit-details-marker { display: none; }
+.estado summary > span { display: inline-flex; align-items: center; gap: 0.5rem; }
+.estado summary::after { content: "Ver detalle"; color: var(--acento); font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
+.estado[open] summary::after { content: "Ocultar detalle"; }
+.estado dl { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; padding-block: 0.75rem; }
+.estado dd { margin: 0; color: var(--tinta); font-weight: 600; }
+.estado dt { font-size: 0.875rem; }

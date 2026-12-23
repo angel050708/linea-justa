@@ -1,0 +1,6 @@
+.mas { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem 1rem; padding-block: 1rem; border-top: 4px solid var(--tinta); }
+.mas p { font: 900 1.625rem/0.95 var(--cartel), sans-serif; word-spacing: 0.06em; }
+.acciones { display: flex; gap: 0.5rem; }
+.cerrar { min-height: 44px; padding-inline: 0.75rem; border: 0; background: none; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+.tope { display: grid; justify-items: start; gap: 0.75rem; padding: 1.25rem; background: var(--superficie); }
+.tope h3 { font: 900 1.625rem/0.95 var(--cartel), sans-serif; word-spacing: 0.06em; }

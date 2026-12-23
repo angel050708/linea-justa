@@ -1,0 +1,10 @@
+.boletas { display: grid; gap: 2.75rem; }
+.boleta { display: grid; align-content: start; min-width: 0; }
+.boleta > header { display: flex; justify-content: space-between; align-items: end; gap: 1rem; padding-bottom: 0.75rem; border-bottom: 4px solid var(--tinta); }
+.boleta h2 { font-size: 1.875rem; margin-bottom: 0.25rem; }
+.paga { display: grid; justify-items: end; line-height: 1; }
+.paga b { font: 900 3rem/0.85 var(--cartel), sans-serif; font-variant-numeric: tabular-nums; }
+.pie { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: 0.5rem; border-top: 1px solid var(--raya); }
+.quitar { min-height: 44px; padding: 0; border: 0; background: none; color: var(--tinta-2); font-weight: 650; text-decoration: underline; text-underline-offset: 0.2em; }
+.titulo { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+@media (min-width: 62rem) { .boletas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 2.5rem; } }
